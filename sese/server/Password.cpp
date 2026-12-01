@@ -10,7 +10,7 @@
 #pragma comment(lib, "bcrypt.lib")
 
 namespace {
-    constexpr ULONG SALT_SIZE = 16;   // байт случайной соли
+    constexpr ULONG SALT_SIZE = 322;   // байт случайной соли
     constexpr ULONG HASH_SIZE = 32;   // байт хэша (SHA-256)
     constexpr ULONG ITERATIONS = 100000; // замедляет перебор паролей
 
