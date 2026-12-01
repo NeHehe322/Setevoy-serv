@@ -9,6 +9,7 @@
 #include <cstdio>
 #include <fmt/format.h>
 #include <fmt/color.h>
+#include <conio.h>
 
 #define PORT 8080
 
@@ -35,6 +36,7 @@ void receive(const SOCKET connectSocket) {
         }
         else {
             fmt::println(errorStyle, "Server close the connection");
+            _getch();
             exit(0);
         }
     }
